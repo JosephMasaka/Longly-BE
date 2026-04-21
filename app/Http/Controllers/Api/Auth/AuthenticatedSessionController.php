@@ -29,7 +29,7 @@ class AuthenticatedSessionController extends Controller
 
             $user = User::create($validated);
 
-            Auth::login($user);
+            Auth::login($user, true);
 
             return $this->success($user, 'User registered successfully', 201);
 
